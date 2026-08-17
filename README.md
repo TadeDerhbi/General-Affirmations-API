@@ -1,3 +1,5 @@
+![Status](https://img.shields.io/website?url=https%3A%2F%2Fgeneral-affirmations-api-production.up.railway.app%2Fhealth&label=api)
+
 # Affirmations API
 
 A small, standalone REST API that serves affirmations by category. Built to be reused across any app (WOA and future projects), not tied to Firebase.
